@@ -1,9 +1,10 @@
 import { NavLink, Outlet } from 'react-router-dom'
 
 const TABS = [
-  { to: '/', label: 'Closet', emoji: '🛍️' },
+  { to: '/', label: 'Closet', emoji: '👗' },
   { to: '/probador', label: 'Probador', emoji: '🪞' },
   { to: '/inspirame', label: 'Inspirame', emoji: '✨' },
+  { to: '/wishlist', label: 'Wishlist', emoji: '🛍️' },
   { to: '/favoritos', label: 'Favs', emoji: '💖' },
   { to: '/muneca', label: 'Yo', emoji: '🎀' },
 ]
